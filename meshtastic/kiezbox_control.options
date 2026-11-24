@@ -1,3 +1,4 @@
 *KiezboxMessage.Router.sw_version max_size:32
 *KiezboxMessage.Router.model max_size:32
 *KiezboxMessage.Emergency.message max_size:64
+meshtastic/kiezbox_control.proto enum_to_string:true
